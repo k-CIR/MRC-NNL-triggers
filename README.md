@@ -1,4 +1,4 @@
-# Psychopy_NNL_trigger
+# MRC-NNL-triggers
 
 Example code for triggering / listening to a **NordicNeuroLab (NNL) SyncBox**
 in "Computer Controlled" mode over a plain USB (serial) connection, for use
